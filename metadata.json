@@ -1,0 +1,8 @@
+{
+  "name": "VidMarketingAI",
+  "description": "AI-Powered Video Marketing & Sales Automation Application for Cinematic video gen, Lead Capture CRM, CRM Automation, and unified metrics analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
